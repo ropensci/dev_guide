@@ -59,7 +59,7 @@ Se você perdeu o prazo de uma semana para aceitar o convite para a organizaçã
 
 ### Notificar editores {#ping-editors}
 
-Envie um e-mail aos editores para que se ofereçam como voluntários.
+Envia um e-mail para a equipe editorial convidando para gerenciar a revisão de um pacote.
 
 
 ```markdown
