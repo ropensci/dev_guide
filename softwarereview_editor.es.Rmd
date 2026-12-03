@@ -349,7 +349,7 @@ Aunque esta guía se esfuerza por ofrecer orientación suficiente para la mayor�
 Si observas algo que pueda editarse o añadirse productivamente a esta *Guía de desarrollo* abre una *issue* o *PR*.
 Aparte de estos principios generales, estas revisiones proporcionan ejemplos útiles:
 
-- Ejemplo duro pero constructivo: la parte de esta revisión que sugiere una reescritura de la viñeta: [ropensci/software-review#191 (comentario)](https://github.com/ropensci/software-review/issues/191#issuecomment-368254623).
+- Ejemplo sin azucar pero constructivo: [ropensci/software-review#599 (comentario)](https://github.com/ropensci/software-review/issues/599#issuecomment-1936698026).
 - [El paquete `slopes`](https://github.com/ropensci/software-review/issues/420) que acabó siendo rediseñado fundamentalmente en respuesta a las revisiones. 
   Todas las revisiones fueron en todo momento totalmente constructivas, lo que parece haber desempeñado un papel importante a la hora de motivar a quienes desarrollaron el paquete a embarcarse en una revisión tan importante. 
   Comentarios como, *"este paquete no..."* o *"no tiene ..."* iban seguidas invariablemente de sugerencias constructivas sobre lo que se podría hacer (hay, por ejemplo, [varias en una de las primeras revisiones](https://github.com/ropensci/software-review/issues/420#issuecomment-858231647)).
