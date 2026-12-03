@@ -2,7 +2,7 @@
 
 ```{block, type="summaryblock"}
 Obrigado por aceitar revisar um pacote para a rOpenSci! 
-Estamos ansiosos para que sua perspectiva única e sua experiência contribuam para o projeto que está em análise.
+Estamos ansiosos para que sua perspectiva única e sua experiência contribuam para o pacote que está em análise.
 Este capítulo consiste em nossas diretrizes para [preparar](#preparereview), [enviar](#submitreview) e [acompanhar](#followupreviewer) a sua revisão.
 
 Você pode entrar em contato com o(a) editor(a) responsável pela submissão para esclarecer qualquer dúvida que tenha sobre o processo ou sobre a sua revisão.
@@ -148,10 +148,10 @@ Assim como esperamos dos(as) autores(as), exigimos que os(as) revisores(as) divu
 Exemplos de uso aceitável incluem a geração de uma visão geral das funcionalidades de um pacote ou a análise do histórico do Git para fornecer uma visão geral das decisões de desenvolvimento.
 Pedimos aos revisores que sejam o mais transparentes possível.
 
-Não deixe que a IA produza uma resenha que você depois tenha que revisar.
+Não deixe que a IA produza uma revisão que você depois apenas corrija.
 Use a IA, no máximo, como uma ferramenta complementar.
 
-Lembre-se de que solicitamos sua resenha para obter *sua* perspectiva única e para que o pacote se beneficie de *sua* experiência.
+Lembre-se de que solicitamos sua revisão para obter *sua* perspectiva única e para que o pacote se beneficie de *sua* experiência.
 
 
 ### Comentários sobre o processo {#feedback-on-the-process}

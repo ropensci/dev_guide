@@ -151,10 +151,10 @@ Al igual que con nuestras expectativas para las personas autoras, exigimos a qui
 Algunos ejemplos de uso aceptable incluyen la generación de una descripción general de la funcionalidad del paquete o el análisis del historial de Git para ofrecer una visión general de las decisiones de desarrollo.
 Pedimos a quienes revisan que sean lo más transparentes posible.
 
-No dejes que la IA genere una reseña que luego tengas que corregir.
+No dejes que la IA genere una revisión que luego tengas que corregir.
 Usa la IA, como mucho, como una herramienta complementaria.
 
-Por favor, recuerda que te pedimos tu reseña para conocer *tu* perspectiva única y para que el paquete se beneficie de *tu* experiencia.
+Por favor, recuerda que te pedimos tu revisión para conocer *tu* perspectiva única y para que el paquete se beneficie de *tu* experiencia.
 
 ### Devoluciones sobre el proceso {#feedback-on-the-process}
 
