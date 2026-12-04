@@ -102,7 +102,7 @@ Best,
 - Invite them to the AirTable database of software review (linked in the description of the editors-only channel on Slack).
   Ensure invitation is "Read only".
 
-- Update the "editor" field in the Airtable "reviewers-prod" table (this is used to identify and list current editors within this _Dev Guide_).
+- In the Airtable ["reviewers-prod" table](https://airtable.com/app8dssb6a7PG6Vwj/tblIBMYXKsF4DwhEW) update the `editor` field to "Guest" (this is used to identify and list current editors within this Dev Guide).  You may use the `Editors` view and temporarily adjust the "Filter by editor" to "Add a condition": `or github is @handle`.
 
 - Invite them to the private "editors-only" channel in rOpenSci's Slack workspace (and to the Slack workspace in general if they're not yet there).
 
