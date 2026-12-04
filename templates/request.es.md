@@ -11,10 +11,10 @@ Si aceptas, ten en cuenta que te pediremos que completes las revisiones en tres 
 
 Nuestra [guía de revisión](https://devguide.ropensci.org/es/softwarereview_reviewer.es.html) detalla lo que buscamos en la revisión de un paquete, e incluye enlaces a ejemplos de revisiones. Nuestras normas se detallan en la [guía de empaquetado](https://devguide.ropensci.org/es/pkg_building.es.html) y proporcionamos una [plantilla](https://devguide.ropensci.org/es/reviewtemplate.es.html) para tu revisión. Por favor, asegúrate de que no tienes un [conflicto de intereses](https://devguide.ropensci.org/es/softwarereview_policies.es.html#coi) que te impida revisar este paquete. Si tienes alguna pregunta o comentario, no dudes en preguntarme.
 
-En caso de que utilices inteligencia artificial (IA) para tu revisión, por favor, indica y describe cómo la utilizaste en tu revisión, en aras de la transparencia.
+En caso de que hayas utilizado inteligencia artificial (IA) en tu revisión, por favor, indícalo y describe cómo la utilizaste, en aras de la transparencia.
 No dejes que la IA genere una revisión que luego tú solo corrijas.
 Utiliza la IA, como mucho, como una herramienta complementaria.
-Ten en cuenta que tus opiniones y sugerencias como persona son las que aportan más valor a tu revisión.
+Ten en cuenta que tus opiniones y sugerencias, como persona, son las que aportan mayor valor a tu revisión.
 
 La comunidad de rOpenSci es nuestro mejor activo.
 Nuestro objetivo es que las revisiones sean abiertas, no conflictivas y centradas en mejorar la calidad del software.
