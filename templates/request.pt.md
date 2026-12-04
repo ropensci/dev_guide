@@ -1,12 +1,20 @@
 Caro [REVISOR(A)]
 
-Olá, aqui é [EDITOR(A)]. [COMENTÁRIO AMIGÁVEL]. Estou escrevendo para perguntar se você gostaria de revisar um pacote para a rOpenSci. Como você provavelmente sabe, a rOpenSci realiza revisão por pares de pacotes de R contribuídos para nossa coleção, de maneira semelhante aos periódicos.
+Olá, aqui é [EDITOR(A)]. Estou escrevendo para perguntar se você gostaria de revisar um pacote para a rOpenSci. Como você provavelmente sabe, a rOpenSci realiza revisão por pares de pacotes de R contribuídos para nossa coleção, de maneira semelhante aos periódicos.
 
 O pacote, [PACOTE] de [AUTOR(ES)], faz [FUNÇÃO]. Você pode encontrá-lo no GitHub aqui: [LINK PARA REPOSITÓRIO]. Também conduzimos nosso processo de revisão aberta via GitHub, aqui: [ISSUE DE REVISÃO]
+
+Estou escrevendo para você porque [COMO VOCÊ ESCOLHEU ESTE REVISOR].
+Acredito que o pacote se beneficiaria da sua perspectiva única e da sua experiência.
 
 Se você aceitar, observe que pedimos aos revisores que concluam as avaliações em três semanas. (Descobrimos que a revisão de um pacote leva um tempo semelhante ao de um trabalho acadêmico.)
 
 Nosso [guia para revisores](https://devguide.ropensci.org/pt/softwarereview_reviewer.pt.html) detalha o que procuramos em uma revisão de pacote e inclui links para exemplos de revisão. Nossos padrões estão detalhados em nosso [guia de pacotes](https://devguide.ropensci.org/pt/pkg_building.pt.html) e fornecemos um [modelo](https://devguide.ropensci.org/pt/reviewtemplate.pt.html) de revisão para você usar. Certifique-se de que não haja um [conflito de interesses](https://devguide.ropensci.org/pt/softwarereview_policies.pt.html#coi) que lhe impeça de revisar este pacote. Se você tiver dúvidas ou comentários, sinta-se à vontade para me perguntar.
+
+Caso você utilize IA para sua revisão, por favor, informe e descreva como a utilizou na revisão, por uma questão de transparência.
+Não deixe que a IA produza uma revisão que você depois apenas corrija.
+Use a IA, no máximo, como uma ferramenta complementar.
+Esteja ciente de que são suas percepções e sugestões humanas que agregam mais valor à sua revisão.
 
 A comunidade da rOpenSci é o nosso melhor ativo. Nosso objetivo é que as revisões sejam abertas, não adversas e focadas na melhoria da qualidade do software. Seja respeitoso(a) e gentil! Consulte nosso guia para revisores e o nosso [código de conduta](https://ropensci.org/pt/c%C3%B3digo-de-conduta/) para mais informações.
 
