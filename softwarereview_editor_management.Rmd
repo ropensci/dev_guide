@@ -102,7 +102,7 @@ Best,
 - Invite them to the AirTable database of software review (linked in the description of the editors-only channel on Slack).
   Ensure invitation is "Read only".
 
-- In the ["reviewers-prod" table on Airtable](https://airtable.com/app8dssb6a7PG6Vwj/tblIBMYXKsF4DwhEW), update the `editor` field to "Guest" (this is used to identify and list current editors within this Dev Guide).
+- In the ["reviewers-prod" table on Airtable](https://airtable.com/app8dssb6a7PG6Vwj/tblIBMYXKsF4DwhEW), update the `editor` field to "Guest".
 
 - In the ["guest-editors" table on Airtable](https://airtable.com/app8dssb6a7PG6Vwj/tblRPRDVsjIiquSwJ/viw9v5XttXgiVY6Cu), add a row for the new guest editor.
 
