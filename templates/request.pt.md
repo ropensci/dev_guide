@@ -2,7 +2,7 @@ Caro [REVISOR(A)]
 
 Olá, aqui é [EDITOR(A)]. Estou escrevendo para perguntar se você gostaria de revisar um pacote para a rOpenSci. Como você provavelmente sabe, a rOpenSci realiza a revisão por pares de pacotes de R submetidos à nossa coleção, de maneira semelhante aos periódicos.
 
-O pacote, [PACOTE] de [AUTOR(ES)], faz [FUNÇÃO]. Você pode encontrá-lo no GitHub aqui: [LINK PARA REPOSITÓRIO]. Também conduzimos nosso processo de revisão aberta via GitHub, aqui: [ISSUE DE REVISÃO]
+O pacote, [PACOTE] de [AUTOR(ES)], faz [FUNÇÃO]. Você pode encontrá-lo no GitHub aqui: [LINK PARA REPOSITÓRIO]. Também conduzimos o nosso processo de revisão aberta via GitHub, aqui: [ISSUE DE REVISÃO]
 
 Estou escrevendo para você porque [COMO VOCÊ ESCOLHEU ESTE REVISOR].
 Acredito que o pacote se beneficiaria da sua perspectiva única e da sua experiência.
