@@ -7,6 +7,8 @@ aliases:
 
 ```{block, type="summaryblock"}
 Guidance for managing the editorial team and the [dev guide](#bookrelease).
+It includes data curation such as updating entries on Airtable: we're sorry not all is automated, but we thank you for your efforts.
+Up-to-date date means better insights into the system and better acknowledgements for volunteers!
 ```
 
 ## Recruiting new editors {#recruiting-new-editors}
