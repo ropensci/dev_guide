@@ -91,7 +91,7 @@ Se você pretende enviar um manuscrito de acompanhamento para seu o pacote, a rO
 
 ## O Processo de Revisão {#the-review-process}
 
-- A pessoa [editora](#editors) analisará sua a submissão em até 5 dias úteis e responderá ao longo das próximas etapas. Ela poderá atribuir o pacote a revisores, solicitar que ele seja atualizado para atender aos critérios mínimos antes da revisão ou rejeitá-lo devido à falta de adequação ou sobreposição.
+- A pessoa [editora](https://ropensci.org/software-review/#editors) analisará sua a submissão em até 5 dias úteis e responderá ao longo das próximas etapas. Ela poderá atribuir o pacote a revisores, solicitar que ele seja atualizado para atender aos critérios mínimos antes da revisão ou rejeitá-lo devido à falta de adequação ou sobreposição.
 - Se o seu pacote atender aos critérios mínimos, o(a) editor(a) designará de 1 a 3 revisores. As pessoas revisoras serão solicitadas a fornecer revisões como comentários sobre a sua *issue* dentro de 3 semanas.
 - Enquanto o seu pacote estiver em análise, por favor, não faça nenhuma alteração, exceto correções de emergência. Afinal, os(as) revisores(as) precisam analisar a versão mais recente (a melhor até o momento) do seu software e essa versão não deve sofrer alterações.
 - Exceto no caso de correções urgentes (ex. vulnerabilidades de segurança ou erros que coloquem em risco a permanência do pacote no CRAN), por favor, aguarde até que ambas as revisões estejam concluídas e, em seguida, faça as alterações simultaneamente.

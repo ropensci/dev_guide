@@ -4,16 +4,13 @@ Title: rOpenSci Packages: Development, Maintenance, and Peer Review
 Description: rOpenSci Packages: Development, Maintenance, and Peer Review
 Version: 0.8.1
 Imports:
-    airtabler,
     babeldown (>= 0.0.0.9000),
     babelquarto,
     gert,
-    humaniformat,
     purrr,
     usethis,
     withr
 Remotes: 
-    bergant/airtabler,
     ropensci-review-tools/babeldown,
     ropensci-review-tools/babelquarto,
     quarto=quarto-dev/quarto-r
