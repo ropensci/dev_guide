@@ -11,7 +11,7 @@ Se você aceitar, observe que pedimos as pessoas revisoras que concluam as avali
 
 Nosso [guia para revisores](https://devguide.ropensci.org/pt/softwarereview_reviewer.pt.html) detalha o que procuramos em uma revisão de pacote e inclui os links para exemplos de revisão. Nossos padrões estão detalhados em nosso [guia de pacotes](https://devguide.ropensci.org/pt/pkg_building.pt.html) e fornecemos um [modelo](https://devguide.ropensci.org/pt/reviewtemplate.pt.html) de revisão para você usar. Certifique-se de que não haja um [conflito de interesses](https://devguide.ropensci.org/pt/softwarereview_policies.pt.html#coi) que lhe impeça de revisar este pacote. Se você tiver dúvidas ou comentários, sinta-se à vontade para me perguntar.
 
-Caso você utilize IA para sua revisão, por favor, informe e descreva como a utilizou na revisão, por uma questão de transparência.
+Caso você utilize a IA na sua revisão, por favor, informe e descreva como a utilizou, por uma questão de transparência.
 Não deixe que a IA produza uma revisão que você depois apenas corrija.
 Use a IA, no máximo, como uma ferramenta complementar.
 Esteja ciente de que são suas percepções e sugestões humanas que agregam mais valor à sua revisão.
