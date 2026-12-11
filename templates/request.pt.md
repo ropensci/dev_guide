@@ -7,7 +7,7 @@ O pacote, [PACOTE] de [AUTOR(ES)], faz [FUNÇÃO]. Você pode encontrá-lo no Gi
 Estou escrevendo para você porque [COMO VOCÊ ESCOLHEU ESTE REVISOR].
 Acredito que o pacote se beneficiaria da sua perspectiva única e da sua experiência.
 
-Se você aceitar, observe que pedimos aos revisores que concluam as avaliações em três semanas. (Descobrimos que a revisão de um pacote leva um tempo semelhante ao de um trabalho acadêmico.)
+Se você aceitar, observe que pedimos as pessoas revisoras que concluam as avaliações em três semanas. (Descobrimos que a revisão de um pacote leva o tempo semelhante ao de um trabalho acadêmico.)
 
 Nosso [guia para revisores](https://devguide.ropensci.org/pt/softwarereview_reviewer.pt.html) detalha o que procuramos em uma revisão de pacote e inclui os links para exemplos de revisão. Nossos padrões estão detalhados em nosso [guia de pacotes](https://devguide.ropensci.org/pt/pkg_building.pt.html) e fornecemos um [modelo](https://devguide.ropensci.org/pt/reviewtemplate.pt.html) de revisão para você usar. Certifique-se de que não haja um [conflito de interesses](https://devguide.ropensci.org/pt/softwarereview_policies.pt.html#coi) que lhe impeça de revisar este pacote. Se você tiver dúvidas ou comentários, sinta-se à vontade para me perguntar.
 
