@@ -79,6 +79,7 @@ Reviewers may also re-generate package check results from `@ropensci-review-bot`
 
 Please be respectful and kind to the authors in your reviews. Our [code of conduct](#code-of-conduct) is mandatory for everyone involved in our review process. We expect you to submit your review within 3 weeks, depending on the deadline set by the editor. Please contact the editor directly or in the submission thread to inform them about possible delays.
 
+Do not use generative AI tools to produce text used for communication in the review process: your issue comments should be in your own words. Now, this does not apply to translations between human languages.
 
 #### Formatting {#prefixing}
 

@@ -254,6 +254,7 @@ This might be helpful as it allows you to gauge:
   Prefix each of your comments with an [identifier consisting of your initials and a number](#prefixing) e.g. `ml01`, `ml02`, etc.
   You can also streamline your editor checks by using the [`pkgreviewr` package created by  former editor Anna Krystalli](https://docs.ropensci.org/pkgreviewr/articles/editors.html).
   Please strive to finish the checks and start looking for reviewers within 5 working days.
+- Do not use generative AI tools to produce text used for communication in the review process: your issue comments should be in your own words. Now, this does not apply to translations between human languages.
 - Check against policies for [fit](#aims-and-scope) and [overlap](#overlap).
   Initiate discussion via Slack #software-review channel if needed for edge cases that haven't been caught by previous checks by the EiC.
   If rejected, see [this section](#outofscoperesponse) about how to respond.
