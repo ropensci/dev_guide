@@ -91,7 +91,7 @@ Si tiene intención de enviar un artículo científico sobre tu paquete, rOpenSc
 
 ## El proceso de revisión {#the-review-process}
 
-- Una persona realizará la [edición](#editors) y revisará tu envío en un plazo de 5 días laborables y te responderá con los siguientes pasos a seguir. Puede asignar el paquete a personas para que lo revisen, solicitar que el paquete se actualice para cumplir los criterios mínimos antes de la revisión, o rechazar el paquete porque el mismo no encaja en rOpenSci o porque se solapa con uno ya existente.
+- Una persona realizará la [edición](https://ropensci.org/es/software-review/#editors) y revisará tu envío en un plazo de 5 días laborables y te responderá con los siguientes pasos a seguir. Puede asignar el paquete para su revisión, solicitar que se actualice para cumplir con los criterios mínimos antes de la revisión, o rechazarlo porque no encaja en rOpenSci o porque se solapa con uno ya existente.
 - Si tu paquete cumple con los criterios mínimos, se le asignará de 1 a 3 personas para hacer la revisión, a quienes se les pedirá proporcionar revisiones en forma de comentarios sobre tu *issue* en un plazo máximo de 3 semanas.
 - Mientras se revisa tu paquete, por favor, no hagas ningún cambio, salvo las correcciones urgentes. De hecho, los revisores deben poder revisar la última versión (la mejor hasta ahora) de tu software, y esa versión no debería cambiar.
 - Salvo en el caso de correcciones urgentes (e.j. vulnerabilidades de seguridad, o errores que que arriesgan la retention del paquete en CRAN), por favor, espera a que se hayan recibido ambas revisiones antes de realizar los cambios y, luego, abórdalos simultáneamente.
