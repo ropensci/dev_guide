@@ -2,6 +2,7 @@
 
 ## Dev version
 
+- 2026-12-11, explain LLMs should not be used to generate text except translations (#1052).
 - 2026-12-11, remove Airtable data use in favor of linking to the website (#1077).
 - 2026-11-30, ask to hold off on changes until both reviews are in (#1071).
 - 2026-11-23, add more mention of human value of review (#1045).
