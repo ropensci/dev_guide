@@ -16,7 +16,7 @@ Não deixe que a IA produza uma revisão que você depois apenas corrija.
 Use a IA, no máximo, como uma ferramenta complementar.
 Esteja ciente de que são suas percepções e sugestões humanas que agregam mais valor à sua revisão.
 
-A comunidade da rOpenSci é o nosso melhor ativo. Nosso objetivo é que as revisões sejam abertas, não adversas e focadas na melhoria da qualidade do software. Seja respeitoso(a) e gentil! Consulte nosso guia para revisores e o nosso [código de conduta](https://ropensci.org/pt/c%C3%B3digo-de-conduta/) para mais informações.
+A comunidade da rOpenSci é o nosso melhor ativo. Nosso objetivo é que as revisões sejam abertas, não adversas e focadas na melhoria da qualidade do software. Seja respeitoso(a) e gentil! Consulte o nosso guia para revisores e o nosso [código de conduta](https://ropensci.org/pt/c%C3%B3digo-de-conduta/) para mais informações.
 
 
 [CASO TENHA SOLICITADO MENTORIA: Você indicou em seu formulário que prefere ter uma orientação para sua primeira revisão. Sinta-se à vontade para entrar em contato comigo sempre que precisar durante esse processo, incluindo fazer perguntas por e-mail e Slack (você receberá um convite para o Slack da rOpenSci) e compartilhar os rascunhos de sua revisão para feedback antes de postá-los. Também ficarei feliz em fazer uma breve videochamada para explicar como o processo funciona. Por favor, me avise em sua resposta se você deseja agendar uma.]
