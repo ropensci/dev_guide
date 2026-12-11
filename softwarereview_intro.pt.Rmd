@@ -10,7 +10,7 @@ _Se você usar os nossos padrões/checklists/etc ao revisar um software em outro
 
 ## O que é a revisão de software por pares da rOpenSci? {#whatissoftwarereview}
 
-A [coleção de pacotes](https://ropensci.org/packages/) da rOpenSci é resultado parcialmente das contribuições de membros(as) da equipe e parcialmente das contribuições de membros(as) da comunidade, o que significa que a coleção provém de uma grande diversidade de habilidades e de experiência de pessoas desenvolvedoras. Como garantir a qualidade de toda a coleção? É aí que entra a revisão de software por pares: os pacotes contribuídos pela comunidade passam por um processo de revisão transparente, construtivo, não adversarial e aberto. Para esse processo, que depende principalmente de trabalho voluntário, os(as) [editores(as) associados(as)](#associateditors) gerenciam o fluxo de submissões e garantem o andamento dos envios; os(as) autores(as) criam, submetem e aprimoram os seus pacotes; os(as) [revisores(as)](#reviewers), duas pessoas por submissão, examinam o código e a experiência do(a) usuário(a). [Esta publicação no blog](https://www.numfocus.org/blog/how-ropensci-uses-code-review-to-promote-reproducible-science/), escrita por editores(as) da rOpenSci, é uma boa introdução à revisão de software por pares da rOpenSci. Outras postagens sobre a própria revisão e sobre os pacotes revisados podem ser encontradas [através da tag "software-peer-review" no blog da rOpenSci](https://ropensci.org/tags/software-peer-review/).
+A [coleção de pacotes](https://ropensci.org/packages/) da rOpenSci é resultado parcialmente das contribuições de membros(as) da equipe e parcialmente das contribuições de membros(as) da comunidade, o que significa que a coleção provém de uma grande diversidade de habilidades e de experiência de pessoas desenvolvedoras. Como garantir a qualidade de toda a coleção? É aí que entra a revisão de software por pares: os pacotes contribuídos pela comunidade passam por um processo de revisão transparente, construtivo, não adversarial e aberto. Para esse processo, que depende principalmente de trabalho voluntário, os(as) [editores(as) associados(as)](https://ropensci.org/software-review/#editors) gerenciam o fluxo de submissões e garantem o andamento dos envios; os(as) autores(as) criam, submetem e aprimoram os seus pacotes; os(as) [revisores(as)](https://ropensci.org/software-review/#reviewers), duas pessoas por submissão, examinam o código e a experiência do(a) usuário(a). [Esta publicação no blog](https://www.numfocus.org/blog/how-ropensci-uses-code-review-to-promote-reproducible-science/), escrita por editores(as) da rOpenSci, é uma boa introdução à revisão de software por pares da rOpenSci. Outras postagens sobre a própria revisão e sobre os pacotes revisados podem ser encontradas [através da tag "software-peer-review" no blog da rOpenSci](https://ropensci.org/tags/software-peer-review/).
 
 Você pode reconhecer os pacotes da rOpenSci que foram revisados por pares por meio de um selo (*badge*) verde com o texto "peer-reviewed" em seu README, com os links para as suas revisões ([por exemplo](https://github.com/ropensci/restez#locally-query-genbank-)); e por meio de um botão azul com o texto *"Peer-reviewed"* próximo à sua descrição na [página de pacotes da rOpenSci](https://ropensci.org/packages/) com os links para as revisões.
 
@@ -49,89 +49,7 @@ Além disso, os(as) autores(as) e revisores(as) podem entrar em contato com os(a
 
 ## Editores(as) e revisores(as) {#editors-and-reviewers}
 
-O processo de revisão de software por pares da rOpenSci é conduzido pela nossa equipe dedicada de editores(as) e revisore(as). Informações sobre a equipe atual e o andamento da revisão de software por pares podem ser consultadas em nosso [painel interativo](https://dashboard.ropensci.org).
-
-```{r}
-#| echo: false
-#| results: 'asis'
-if (nzchar(Sys.getenv("AIRTABLE_API_KEY"))) {
-  source(
-    file.path("scripts", "airtable-get-data.R"),
-    local = knitr::knit_global()
-  )
-}
-```
-
-### Editor(a)-Chefe
-
-
-```{r}
-#| echo: false
-#| results: 'asis'
-if (nzchar(Sys.getenv("AIRTABLE_API_KEY"))) {
-  source(
-    file.path("scripts", "airtable-get-eic.pt.R"),
-    local = knitr::knit_global()
-  )
-} else {
-  cat("_No Airtable data available._")
-}
-```
-
-
-### Editores(as) associados(as) {#associateditors}
-
-O processo de revisão de software por pares da rOpenSci é conduzido por:
-
-```{r}
-#| echo: false
-#| results: 'asis'
-if (nzchar(Sys.getenv("AIRTABLE_API_KEY"))) {
-  source(
-    file.path("scripts", "airtable-get-editors.R"),
-    local = knitr::knit_global()
-  )
-} else {
-  cat("_No Airtable data available._")
-}
-```
-
-### Revisores(as) e editores(as) passados(as)
-
-Agradecemos as seguintes pessoas que dedicaram o seu tempo e conhecimento para revisar os pacotes submetidos à rOpenSci.
-
-```{r}
-#| echo: false
-#| results: 'asis'
-if (nzchar(Sys.getenv("AIRTABLE_API_KEY"))) {
-  source(
-    file.path("scripts", "airtable-get-reviewers.R"),
-    local = knitr::knit_global()
-  )
-} else {
-  cat("_No Airtable data available._")
-}
-```
-
-
-Também agradecemos aos seguintes editores(as) que atuaram anteriormente.
-
-```{r editors_past, echo=FALSE, results='asis'}
-if (nzchar(Sys.getenv("AIRTABLE_API_KEY"))) {
-  cat(gen_ed_out(editors_past), sep = "")
-} else {
-  cat("_No Airtable data available._")
-}
-```
-
-E aos(as) seguintes que atuaram como editores(as) convidados(as).
-
-```{r guest-editors-out, echo=FALSE, results='asis'}
-if (nzchar(Sys.getenv("AIRTABLE_API_KEY"))) {
-  cat(gen_ed_out(guest_editors), sep = "")
-} else {
-  cat("_No Airtable data available._")
-}
-```
-
-
+O processo de revisão por pares do software da rOpenSci é conduzido por nossa equipe de
+pessoas editoras e revisoras especializadas. 
+Você pode encontrar informações sobre a equipe atual em nosso [site](https://ropensci.org/software-review/).
+O status atual da revisão por pares de software pode ser consultado no nosso [painel interativo](https://ropensci-review-tools.github.io/dashboard/).

@@ -10,7 +10,7 @@ _If you use our standards/checklists etc. when reviewing software elsewhere, do 
 
 ## What is rOpenSci Software Peer Review? {#whatissoftwarereview}
 
-rOpenSci's [suite of packages](https://ropensci.org/packages/) is partly contributed by staff members and partly contributed by community members, which means the suite stems from a great diversity of skills and experience of developers. How to ensure quality for the whole set? That's where software peer review comes into play: packages contributed by the community undergo a transparent, constructive, non adversarial and open review process. For that process relying mostly on volunteer work, [associate editors](#associateditors) manage the incoming flow and ensure progress of submissions; authors create, submit and improve their package; [reviewers](#reviewers), two per submission, examine the software code and user experience. [This blog post](https://www.numfocus.org/blog/how-ropensci-uses-code-review-to-promote-reproducible-science/) written by rOpenSci editors is a good introduction to rOpenSci software peer review  Other blog posts about review itself and reviewed packages can be found [via the "software-peer-review" tag on rOpenSci blog](https://ropensci.org/tags/software-peer-review/).
+rOpenSci's [suite of packages](https://ropensci.org/packages/) is partly contributed by staff members and partly contributed by community members, which means the suite stems from a great diversity of skills and experience of developers. How to ensure quality for the whole set? That's where software peer review comes into play: packages contributed by the community undergo a transparent, constructive, non adversarial and open review process. For that process relying mostly on volunteer work, [associate editors](https://ropensci.org/software-review/#editors) manage the incoming flow and ensure progress of submissions; authors create, submit and improve their package; [reviewers](https://ropensci.org/software-review/#reviewers), two per submission, examine the software code and user experience. [This blog post](https://www.numfocus.org/blog/how-ropensci-uses-code-review-to-promote-reproducible-science/) written by rOpenSci editors is a good introduction to rOpenSci software peer review  Other blog posts about review itself and reviewed packages can be found [via the "software-peer-review" tag on rOpenSci blog](https://ropensci.org/tags/software-peer-review/).
 
 You can recognize rOpenSci packages that have been peer-reviewed via a green "peer-reviewed" badge in their README, linking to their reviews (cf [this example](https://github.com/ropensci/restez#locally-query-genbank-)); and via a blue comment icon near their description on [rOpenSci packages page](https://ropensci.org/packages/), also linking to the reviews.
 
@@ -50,91 +50,7 @@ Furthermore, authors and reviewers can contact the editors privately if they hav
 ## Editors and reviewers {#editors-and-reviewers}
 
 
-rOpenSci's Software Peer Review process is run by our team of dedicated editors and reviewers.
-Information on the current team, and the current status of software peer review, can be seen on our [interactive dashboard](https://dashboard.ropensci.org).
-
-```{r}
-#| echo: false
-#| results: 'asis'
-#| warning: false
-if (nzchar(Sys.getenv("AIRTABLE_API_KEY"))) {
-  source(
-    file.path("scripts", "airtable-get-data.R"),
-    local = knitr::knit_global()
-  )
-}
-```
-
-
-### Editor-in-Chief
-
-```{r}
-#| echo: false
-#| results: 'asis'
-if (nzchar(Sys.getenv("AIRTABLE_API_KEY"))) {
-  source(
-    file.path("scripts", "airtable-get-eic.R"),
-    local = knitr::knit_global()
-  )
-} else {
-  cat("_No Airtable data available._")
-}
-```
-
-
-### Editorial team
-
-
-Our current team of editors for software peer-review includes:
-
-```{r}
-#| echo: false
-#| results: 'asis'
-if (nzchar(Sys.getenv("AIRTABLE_API_KEY"))) {
-  source(
-    file.path("scripts", "airtable-get-editors.R"),
-    local = knitr::knit_global()
-  )
-} else {
-  cat("_No Airtable data available._")
-}
-```
-
-### Reviewers and former editors
-
-We are grateful to the following individuals who have offered up their time and expertise to review packages submitted to rOpenSci.
-
-```{r}
-#| echo: false
-#| results: 'asis'
-if (nzchar(Sys.getenv("AIRTABLE_API_KEY"))) {
-  source(
-    file.path("scripts", "airtable-get-reviewers.R"),
-    local = knitr::knit_global()
-  )
-} else {
-  cat("_No Airtable data available._")
-}
-```
-
-We are also grateful to the following individuals who have previously served as editors.
-
-```{r editors_past, echo=FALSE, results='asis'}
-if (nzchar(Sys.getenv("AIRTABLE_API_KEY"))) {
-  cat(gen_ed_out(editors_past), sep = "")
-} else {
-  cat("_No Airtable data available._")
-}
-```
-
-And the following who have served as guest editors.
-
-```{r guest-editors-out, echo=FALSE, results='asis'}
-if (nzchar(Sys.getenv("AIRTABLE_API_KEY"))) {
-  cat(gen_ed_out(guest_editors), sep = "")
-} else {
-  cat("_No Airtable data available._")
-}
-```
-
-
+rOpenSci’s Software Peer Review process is run by our team of dedicated
+editors and reviewers. 
+Information on the current team can be found on our [website](https://ropensci.org/software-review/).
+The current status of software peer review, can be seen on our [interactive dashboard](https://ropensci-review-tools.github.io/dashboard/).
