@@ -67,7 +67,7 @@ Además, tanto quienes envían paquete y quienes los revisan tienen la posibilid
 
 ## Personas responsables de edición y revisión {#editors-and-reviewers}
 
-El proceso de revisión por pares de software de rOpenSci está a cargo de nuestro equipo de
-editores y revisores especializados. 
+El proceso de revisión por pares de software de rOpenSci está a cargo de nuestro equipo
+editorial y de revisión especializados. 
 Puedes encontrar información sobre el equipo actual en nuestro [sitio web](https://ropensci.org/es/software-review/).
 El estado actual de la revisión por pares de software se puede consultar en nuestro [panel interactivo](https://ropensci-review-tools.github.io/dashboard/).
