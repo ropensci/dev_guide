@@ -36,6 +36,7 @@ jobs:
         with:
           cache-version: 3
           extra-packages: local::.
+          dependencies: '"hard"'
 
       - name: Render book
         run: Rscript -e 'babelquarto::render_book()'

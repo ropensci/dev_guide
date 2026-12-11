@@ -4,12 +4,24 @@ Title: rOpenSci Packages: Development, Maintenance, and Peer Review
 Description: rOpenSci Packages: Development, Maintenance, and Peer Review
 Version: 0.8.1
 Imports:
-    babeldown (>= 0.0.0.9000),
     babelquarto,
-    gert,
+    brio,
+    curl,
+    knitr,
     purrr,
-    usethis,
-    withr
+    rmarkdown,
+    withr,
+    xml2
+Suggests:
+    babeldown (>= 0.0.0.9000),
+    fs,
+    gert,
+    jsonlite,
+    keyring,
+    snakecase,
+    tibble,
+    tinkr,
+    usethis
 Remotes: 
     ropensci-review-tools/babeldown,
     ropensci-review-tools/babelquarto,
