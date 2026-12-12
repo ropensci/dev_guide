@@ -28,6 +28,8 @@
 
 - [ ] Check spelling using [the `devguide_spelling()` function from the {devguider} package](https://github.com/ropensci-org/devguider). Update the [WORDLIST](https://github.com/ropensci/dev_guide/blob/master/inst/WORDLIST) as necessary.
 
+- [ ] Update the authors in `.zenodo.json` by running `Rscript scripts/zenodo-metadata.R` (any missing ORCID needs to be added to [roweb3's `team.json`](https://github.com/ropensci/roweb3/blob/main/data/team/team.json)).
+
 - [ ] Squash and merge the PR from dev to master.
 
 - [ ] GitHub release, check Zenodo release.

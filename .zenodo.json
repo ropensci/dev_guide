@@ -1,6 +1,8 @@
 {
     "description": "Guide for package authors, maintainers, reviewers and editors in rOpenSci software peer-review system. The first section of the book contains our guidelines for creating and testing R packages. The second section is dedicated to rOpenSci's software peer review process: what it is, our policies, and specific guides for authors, editors and reviewers throughout the process. The third and last section features our best practice for nurturing your package once it has been onboarded: how to collaborate with other developers, how to document releases, how to promote your package and how to leverage GitHub as a development platform. The third section also features a chapter for anyone wishing to start contributing to rOpenSci packages.",
-    "license": {"id":"CC-BY-4.0"},
+    "license": {
+        "id": "CC-BY-4.0"
+    },
     "title": "rOpenSci Packages: Development, Maintenance, and Peer Review",
     "upload_type": "software",
     "publication_type": "book",
@@ -10,138 +12,159 @@
         },
         {
             "name": "Anderson, Brooke",
-            "affiliation": "Colorado State University"
+            "orcid": "0000-0002-5012-9035"
         },
         {
             "name": "Bellini Saibene, Yanina",
-            "affiliation": "rOpenSci",
             "orcid": "0000-0002-4522-7466"
         },
         {
             "name": "Butland, Stefanie",
-            "affiliation": "Openscapes",
             "orcid": "0000-0002-5427-8951"
         },
         {
             "name": "Chamberlain, Scott",
-            "affiliation": "rOpenSci",
             "orcid": "0000-0003-1444-9135"
         },
         {
             "name": "DeCicco, Laura",
-            "affiliation": "USGS",
             "orcid": "0000-0002-3915-9487"
         },
         {
             "name": "Gustavsen, Julia",
-            "affiliation": "Agroscope",
             "orcid": "0000-0002-4764-4802"
         },
         {
             "name": "Krystalli, Anna",
-            "affiliation": "University of Sheffield RSE",
             "orcid": "0000-0002-2378-4915"
         },
         {
             "name": "LaZerte, Steffi",
-            "affiliation": "rOpenSci",
             "orcid": "0000-0002-7690-8360"
         },
         {
             "name": "Lepore, Mauro",
-            "affiliation": "2 Degrees Investing Initiative",
             "orcid": "0000-0002-1986-7988"
         },
         {
             "name": "Mullen, Lincoln",
-            "affiliation": "George Mason University",
             "orcid": "0000-0001-5103-6917"
         },
         {
             "name": "Padgham, Mark",
-            "affiliation": "rOpenSci",
             "orcid": "0000-0003-2172-5265"
         },
         {
             "name": "Ram, Karthik",
-            "affiliation": "rOpenSci",
             "orcid": "0000-0002-0233-1757"
         },
         {
             "name": "Ross, Noam",
-            "affiliation": "EcoHealth Alliance",
             "orcid": "0000-0002-2136-0000"
         },
         {
-            "name": "Salmon, Ma\u00eblle",
-            "affiliation": "rOpenSci",
+            "name": "Salmon, Maëlle",
             "orcid": "0000-0002-2815-0399"
         },
         {
             "name": "Vidoni, Melina",
-            "affiliation": "RMIT University (School of Science)",
             "orcid": "0000-0002-4099-1430"
         },
         {
             "name": "Riederer, Emily",
-            "affiliation": "Capital One",
             "orcid": "0000-0002-1788-7934"
         },
         {
             "name": "Sparks, Adam",
-            "affiliation": "Department of Primary Industries and Regional Development",
             "orcid": "0000-0002-0061-8359"
         },
         {
             "name": "Hollister, Jeff",
-            "affiliation": "US Environmental Protection Agency",
             "orcid": "0000-0002-9254-9740"
         },
         {
-            "name": "Toby Hocking",
-            "affiliation": "Northern Arizona University",
+            "name": "Hocking, Toby",
             "orcid": "0000-0002-3146-0865"
         },
         {
-            "name": "Emi Tanaka",
-            "affiliation": "Biological Data Science Institute, Australian National University",
+            "name": "Tanaka, Emi",
             "orcid": "0000-0002-1455-259X"
         },
         {
-            "name": "Jouni Helske",
-            "affiliation": "University of Jyväskylä, Finland",
+            "name": "Helske, Jouni",
             "orcid": "0000-0001-7130-793X"
         },
         {
-            "name": "Beatriz Milz",
-            "affiliation": "Federal University of ABC (UFABC), Brazil",
+            "name": "Milz, Beatriz",
             "orcid": "0000-0002-3064-4486"
         },
         {
-            "name": "Margaret Siple",
-            "affiliation": "NOAA AFSC Groundfish Assessment Program - RACE division",
+            "name": "Siple, Margaret",
             "orcid": "0000-0002-4260-9856"
         },
         {
-            "name": "Nima Hejazi",
-            "affiliation": "Harvard Chan School of Public Health",
+            "name": "Hejazi, Nima",
             "orcid": "0000-0002-7127-2789"
         },
         {
-            "name": "Andrew Heiss",
-            "affiliation": "Georgia State University",
+            "name": "Heiss, Andrew",
             "orcid": "0000-0002-3948-3914"
         },
         {
-            "name": "Lucy D'Agostino McGowan",
-            "affiliation": "Wake Forest University",
+            "name": "D'Agostino McGowan, Lucy",
             "orcid": "0000-0001-7297-9359"
+        },
+        {
+            "name": "Bolker, Ben",
+            "orcid": "0000-0002-2127-0443"
+        },
+        {
+            "name": "Collado-Torres, Leonardo",
+            "orcid": "0000-0003-2140-308X"
+        },
+        {
+            "name": "da Silva, Natalia",
+            "orcid": "0000-0002-6031-7451"
+        },
+        {
+            "name": "Hernández Mora, Ronny A.",
+            "orcid": "0000-0001-6225-7096"
+        },
+        {
+            "name": "Hicks, Stephanie",
+            "orcid": "0000-0002-7858-0231"
+        },
+        {
+            "name": "Killick, Rebecca",
+            "orcid": "0000-0003-0583-3960"
+        },
+        {
+            "name": "Moraga, Paula",
+            "orcid": "0000-0001-5266-0201"
+        },
+        {
+            "name": "Nitta, Joel",
+            "orcid": "0000-0003-4719-7472"
+        },
+        {
+            "name": "Robitaille, Alec L.",
+            "orcid": "0000-0002-4706-1762"
+        },
+        {
+            "name": "Rodríguez-Sánchez, Francisco",
+            "orcid": "0000-0002-7981-1599"
+        },
+        {
+            "name": "Tierney, Nicholas",
+            "orcid": "0000-0003-1460-8722"
         }
     ],
-  "access_right": "open",
-  "related_identifiers": [{
-    "identifier": "https://github.com/ropensci/dev_guide",
-    "relation": "isIdenticalTo",
-    "scheme": "url"
-  }]
+    "access_right": "open",
+    "related_identifiers": [
+        {
+            "identifier": "https://github.com/ropensci/dev_guide",
+            "relation": "isIdenticalTo",
+            "scheme": "url"
+        }
+    ]
 }

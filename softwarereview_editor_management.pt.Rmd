@@ -22,7 +22,7 @@ Alguns lugares onde o/a Líder de Revisão de Software pode começar a procurar 
 
 - A [página _Community Leaderboard_ do nosso painel editorial](https://dashboard.ropensci.org/community.html), para ajudar a identificar pessoas que contribuíram bastante, mas ainda não atuaram como editoras.
 
-- A lista de pessoas [*revisoras e ex-editoras*](#reviewers).
+- A lista de pessoas [*revisoras e ex-editoras*](https://ropensci.org/software-review/#reviewers).
 
 - Como alternativa, peça sugestões e indicações ao atual conselho editorial.
 

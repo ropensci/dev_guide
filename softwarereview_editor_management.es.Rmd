@@ -22,7 +22,7 @@ Algunos lugares donde el responsable de _Software Review_ puede buscar nuevas pe
 
 - La [página [_Community Leaderboard_ de nuestro panel de control editorial](https://dashboard.ropensci.org/community.html), que ayuda a identificar a personas que han contribuido mucho pero aún no han colaborado en el rol editorial.
 
-- La lista de personas que ya han [*revisado o editado*](#reviewers).
+- La lista de personas que ya han [*revisado o editado*](https://ropensci.org/es/software-review/#reviewers).
 
 - Como alternativa, se puede pedir al equipo editorial actual que aporte sugerencias y proponga personas candidatas.
 

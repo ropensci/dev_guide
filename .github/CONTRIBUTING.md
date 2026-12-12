@@ -11,7 +11,7 @@ Please target your pull requests to the `main` branch.
 
 Deployment is done via [GitHub Actions](.github/workflows).
 The book has a [production version](https://devguide.ropensci.org/) and a [development version](https://devdevguide.netlify.app/).
-Both are updated when there are changes in their sources but also once a day to ensure the reviewers list is up to date (data pulled from Airtable).
+Both are updated when there are changes in their sources.
 
 * [prod.yml](.github/workflows/prod.yml): whenever there's a GitHub release, the book is built and its content is then pushed to the `gh-pages` branch. That branch serves ropensci.github.io/dev_guide which is redirected to https://devguide.ropensci.org/
 
@@ -28,8 +28,8 @@ Refer to [this blog post for more details and resources about bookdown deploymen
 If you're an associate editor, you can also push directly to `main` for small fixes. 
 We shall use PRs to `main` for discussing larger updates.
 
-If you're an associate editor and you want to render the book locally you need to install Quarto and the other dependencies stated in [DESCRIPTION](DESCRIPTION) in particular use `pak::pak("bergant/airtabler")`, and [get and store an Airtable API key following their instructions](https://github.com/bergant/airtabler#get-and-store-the-api-key) (if you're not an editor, you don't have access to our Airtable base but you can still build the book, although the Airtable info will be missing). 
-Then use `babelquarto::render_book()` and the book will be generated in the `_book` folder; you can open the book by for instance running `servr::httw("_book")`.
+If you're an associate editor and you want to render the book locally you need to install Quarto and the other dependencies stated in [DESCRIPTION](DESCRIPTION).
+Then use `babelquarto::render_book()`.
 
 ### How to maintain translations
 
