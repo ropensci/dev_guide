@@ -6,7 +6,7 @@ aliases:
 
 ```{block, type="summaryblock"}
 Guía para gestionar el equipo editorial y [cómo gestionar la publicación de una nueva versión de la guía de desarrollo](#bookrelease).
-Esto incluye la gestión de datos, como la actualización de entradas en Airtable: lamentamos que no todo esté automatizado, pero te agradecemos tus esfuerzos.
+Esto incluye la gestión de datos, como la actualización de registros en Airtable: lamentamos que no todo esté automatizado, pero te agradecemos tus esfuerzos.
 ¡Contar con datos actualizados significa obtener una mejor comprensión del sistema y un mayor reconocimiento para los voluntarios!
 ```
 
