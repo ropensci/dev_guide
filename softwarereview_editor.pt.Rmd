@@ -255,6 +255,7 @@ Assim que o pacote receber a etiqueta “editor-checks”, você deverá ver sua
   Inicie todos os seus comentários com um identificador composto por suas iniciais e um número, por exemplo, ml01, ml02, etc.
   Você também pode simplificar as verificações de editor(a) usando o [pacote `pkgreviewr`, criado pela ex-editora Anna Krystalli](https://docs.ropensci.org/pkgreviewr/articles/editors.html).
   Por favor, tente concluir as verificações e começar a buscar revisores(as) dentro de 5 dias úteis.
+- Não utilize ferramentas de IA generativa para produzir textos destinados à comunicação no processo de revisão: seus comentários sobre o artigo devem ser redigidos com suas próprias palavras. Se necessário, você pode usar ferramentas de IA para traduzir entre idiomas.
 - Verifique as políticas em busca de possíveis [ajustes](#aims-and-scope) e [sobreposições](#overlap). 
   Se necessário, inicie uma discussão por meio do canal #software-review do Slack para casos extremos que não tenham sido detectados por verificações anteriores do EiC. 
   Se houver rejeições, consulte [esta seção](#outofscoperesponse) sobre como responder.
