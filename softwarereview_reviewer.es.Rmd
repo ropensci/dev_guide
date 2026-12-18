@@ -75,6 +75,7 @@ Puedes volver a correr la comprobación del paquete de `@ropensci-review-bot` en
 
 Por favor, en tus revisiones dirígete con respeto y amabilidad hacia las personas que presentaron el paquete. Nuestro [código de conducta](#code-of-conduct) es obligatorio para quienes participan en nuestro proceso de revisión. Esperamos que envíes tu revisión en un plazo de 3 semanas, según el plazo establecido por la persona a cargo de la edición. Por favor, ponte en contacto con esta persona directamente o mediante el *issue* de envío para informarle de posibles retrasos.
 
+No utilices herramientas de IA generativa para crear textos destinados a la comunicación en el proceso de revisión: tus comentarios sobre los problemas deben estar redactados con tus propias palabras. Si es necesario, puedes usar herramientas de IA para traducir entre idiomas.
 
 #### Formato {#prefixing}
 
