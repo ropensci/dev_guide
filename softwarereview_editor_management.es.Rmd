@@ -108,7 +108,7 @@ Te deseamos lo mejor,
 
 - En la [tabla «reviewers-prod» de Airtable](https://airtable.com/app8dssb6a7PG6Vwj/tblIBMYXKsF4DwhEW), actualiza el campo `editor` a «Invitado».
 
-- En la [tabla «guest-editors» de Airtable](https://airtable.com/app8dssb6a7PG6Vwj/tblRPRDVsjIiquSwJ/viw9v5XttXgiVY6Cu), agrega una fila para el nuevo editor invitado.
+- En la [tabla «guest-editors» de Airtable](https://airtable.com/app8dssb6a7PG6Vwj/tblRPRDVsjIiquSwJ/viw9v5XttXgiVY6Cu), agrega una fila para la nueva persona invitada a editar.
 
 - Dale acceso al canal privado "editors-only" del espacio de trabajo Slack de rOpenSci (y al espacio de trabajo Slack en general si aún no están allí).
 
