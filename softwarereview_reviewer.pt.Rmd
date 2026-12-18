@@ -73,6 +73,8 @@ Os(as) revisores(as) também podem gerar novamente os resultados da verificaçã
 
 Seja respeitoso e gentil com os(as) autores(as) em suas avaliações. Nosso [código de conduta](#code-of-conduct) é obrigatório para todas as pessoas envolvidas em nosso processo de avaliação. Esperamos que você envie sua avaliação em até 3 (três) semanas, de acordo com o prazo estabelecido pelo(a) editor(a). Para informar sobre possíveis atrasos, entre em contato com o(a) editor(a) diretamente ou mediante ao envio de uma *issue*. 
 
+Não utilize ferramentas de IA generativa para produzir textos destinados à comunicação no processo de revisão: seus comentários sobre o artigo devem ser redigidos com suas próprias palavras. Se necessário, você pode usar ferramentas de IA para traduzir entre idiomas.
+
 #### Formatação {#prefixing}
 
 Você pode estar escrevendo muitos comentários individuais como parte da sua revisão.

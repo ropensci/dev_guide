@@ -255,6 +255,7 @@ Una vez que el paquete reciba la etiqueta «editor-checks», deberías ver su co
   Empieza todos tus comentarios con un identificador formado por tus iniciales y un número, por ejemplo: ml01, ml02, etc.
   También puedes agilizar las comprobaciones editoriales utilizando la plantilla del paquete [`pkgreviewr`, creado por Anna Krystalli cuando formaba parte del equipo editorial](https://docs.ropensci.org/pkgreviewr/articles/editors.html).
   Procura terminar las comprobaciones y empezar a buscar las personas para revisar en un plazo de 5 días laborables.
+- No utilices herramientas de IA generativa para crear textos destinados a la comunicación en el proceso de revisión: tus comentarios sobre los problemas deben estar redactados con tus propias palabras. Si es necesario, puedes usar herramientas de IA para traducir entre idiomas.
 - Comprueba las políticas [de alcance](#aims-and-scope) y [solapamiento](#overlap). Inicia un debate en el canal de Slack #software-review sobre si es necesario, en casos especiales no detectados por comprobaciones previas, que se realice una revisión. Si se rechaza el paquete, consulta [esta sección](#outofscoperesponse) para conocer cómo responder.
   Inicia el debate a través del canal de Slack #software-review si es necesario para casos extremos que no hayan sido detectados en comprobaciones previas de LE.
   Si se rechaza, consulta [esta sección](#outofscoperesponse) sobre cómo responder.
