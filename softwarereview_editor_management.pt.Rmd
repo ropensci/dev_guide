@@ -6,6 +6,8 @@ aliases:
 
 ```{block, type="summaryblock"}
 Orientações para gerenciar a equipe editorial e também sobre [como gerenciar o lançamento de um guia de desenvolvimento] (#bookrelease).
+Isso inclui a curadoria de dados, como a atualização de registros no Airtable: lamentamos que nem tudo seja automatizado, mas agradecemos seus esforços.
+Dados atualizados significam melhores insights sobre o sistema e maior reconhecimento aos voluntários!
 ```
 
 ## Recrutamento de novos editores {#recruiting-new-editors}
@@ -103,7 +105,11 @@ Atenciosamente,
 - Convide-os para o banco de dados AirTable de análise de software (vinculado na descrição do canal, somente para editores, no Slack).
   Certifique-se de que o convite seja "Somente leitura".
 
-- Atualize o campo "editor" na tabela "reviewers-prod" do Airtable (isso é usado para identificar e listar os editores atuais nessa tabela). *Guia do desenvolvedor*).
+
+- Na [tabela “reviewers-prod” no Airtable](https://airtable.com/app8dssb6a7PG6Vwj/tblIBMYXKsF4DwhEW), atualize o campo `editor` para “Convidado”.
+
+- Na [tabela “guest-editors” no Airtable](https://airtable.com/app8dssb6a7PG6Vwj/tblRPRDVsjIiquSwJ/viw9v5XttXgiVY6Cu), adicione uma linha para o novo editor convidado.
+
 - Convide-os para o canal privado "editors-only" no espaço de trabalho Slack da rOpenSci (e para o espaço de trabalho Slack em geral, se eles ainda não estiverem lá).
 
 - Quando eles estiverem no canal "editors-only", publique uma mensagem de boas-vindas informando todos os editores.

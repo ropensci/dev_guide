@@ -7,6 +7,8 @@ aliases:
 
 ```{block, type="summaryblock"}
 Guidance for managing the editorial team and the [dev guide](#bookrelease).
+It includes data curation such as updating entries on Airtable: we're sorry not all is automated, but we thank you for your efforts.
+Up-to-date date means better insights into the system and better acknowledgements for volunteers!
 ```
 
 ## Recruiting new editors {#recruiting-new-editors}
@@ -102,7 +104,9 @@ Best,
 - Invite them to the AirTable database of software review (linked in the description of the editors-only channel on Slack).
   Ensure invitation is "Read only".
 
-- Update the "editor" field in the Airtable "reviewers-prod" table (this is used to identify and list current editors within this _Dev Guide_).
+- In the ["reviewers-prod" table on Airtable](https://airtable.com/app8dssb6a7PG6Vwj/tblIBMYXKsF4DwhEW), update the `editor` field to "Guest".
+
+- In the ["guest-editors" table on Airtable](https://airtable.com/app8dssb6a7PG6Vwj/tblRPRDVsjIiquSwJ/viw9v5XttXgiVY6Cu), add a row for the new guest editor.
 
 - Invite them to the private "editors-only" channel in rOpenSci's Slack workspace (and to the Slack workspace in general if they're not yet there).
 
