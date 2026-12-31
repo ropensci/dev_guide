@@ -103,8 +103,6 @@ Si un paquete tiene funcionalidad que se solapa con otros paquetes, requerimos q
 
 - Una vez confirmado que un paquete puede pasar a un envío completo, se invita a realizarlo y, a continuación, se cierra el _issue_ con la consulta preenvío.
 
-- Etiqueta inicialmente cada nuevo envío completo con ` 0/editorial-team-prep`
-
 - Ejecuta el siguiente comando para enviar por correo electrónico a todas las personas editoras una notificación indicando que estamos buscando quien se haga cargo de la edición:
 
   ```

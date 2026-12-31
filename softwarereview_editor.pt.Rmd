@@ -104,8 +104,6 @@ Você poderia adicionar ao README uma comparação mais detalhada em relação a
 
 - Quando a pessoa que ocupa o papel de EiC estiver convencida de que um pacote pode prosseguir para uma submissão completa, convide as pessoas que submeteram o pacote a abrir uma *issue* de submissão completa e, em seguida, feche a *issue* de consulta de pré-submissão.
 
-- Inicialmente, marque cada novo envio completo com ` 0/editorial-team-prep`
-
 - Execute o seguinte comando para enviar por e-mail a todas as pessoas da equipe editorial uma notificação informando que estamos procurando alguém para assumir a edição:
 
   ```
