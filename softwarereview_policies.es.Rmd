@@ -60,7 +60,7 @@ rOpenSci tiene como objetivo apoyar paquetes que permiten la investigación repr
 Los paquetes enviados a rOpenSci deben encajar en una o más de las categorías indicadas a continuación.
 El software estadístico también puede ser enviado para su revisión por pares, para lo cual tenemos un [conjunto de directrices y normas](https://stats-devguide.ropensci.org/index.html).
 Mientras que el resto de este capítulo se aplica a ambos tipos de software, las categorías que aparecen a continuación son para el software general, y no para el estadístico.
-Si te queda claro si tu paquete encaja en una de las categorías generales o estadísticas, abre un *issue* como consulta previa a la presentación ([**Ejemplos**](https://github.com/ropensci/software-review/issues?q=is%3Aissue+label%3A0%2Fpresubmission)).
+Todos los envíos comienzan con una consulta previa a la presentación, en la que el equipo editorial discute si el paquete encaja en una de las categorías generales o estadísticas ([**Ejemplos**](https://github.com/ropensci/software-review/issues?q=is%3Aissue+label%3A0%2Fpresubmission)).
 
 Como se trata de un documento vivo, estas categorías pueden cambiar con el tiempo y no todos los paquetes incluidos anteriormente estarían en el ámbito de aplicación en la actualidad.
 Por ejemplo, los paquetes de visualización de datos ya no están incluidos.

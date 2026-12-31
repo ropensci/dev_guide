@@ -104,8 +104,6 @@ Could you add a more detailed comparison to the packages you mention in the READ
 
 - Once the EiC is satisfied that a package may proceed to a full submission, invite the authors to open a full submission issue, and then close the pre-submission enquiry.
 
-- Initially tag each new full submission with ` 0/editorial-team-prep`
-
 - Issue the following command to email all editors a notification that we're seeking volunteers for the submission:
 
   ```
