@@ -77,7 +77,7 @@ Si tiene intención de enviar un artículo científico sobre tu paquete, rOpenSc
 ## El proceso de envío {#the-submission-process}
 
 - Para presentar tu paquete a revisión tienes que [abrir un nuevo *issue*](https://github.com/ropensci/software-review/issues/new/choose) en el repositorio de revisión de software y completar la plantilla.
-- La plantilla comienza con una sección que incluye varias variables de estilo HTML (`<!---variable--->`). Éstas son utilizadas por nuestro bot (`ropensci-review-bot`) y no deben modificarse. Los valores de las variables deben completarse ente los puntos de inicio y fin, así:
+- La plantilla comienza con una sección que incluye varias variables de estilo HTML (`<!---variable--->`). Éstas son utilizadas por nuestro bot (`ropensci-review-bot`) y no deben modificarse. Los valores de las variables deben completarse entre los puntos de inicio y fin, así:
 
 ```{bash, eval=F}
 <!---variable--->insertar valor aquí<!---end-variable>
